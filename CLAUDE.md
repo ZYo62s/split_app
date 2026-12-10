@@ -29,7 +29,7 @@
 ## 3. 技術限制
 
 - 前端：Expo + Expo Router + TypeScript（strict 模式）。用 EAS development build 測試，**不用 Expo Go**。
-- 後端：Supabase（Auth 匿名登入、Postgres、Row Level Security、Realtime）。
+- 後端：Supabase（Auth Email 驗證碼登入〔6 位數 OTP，不用密碼〕、Postgres、Row Level Security、Realtime）。
 - 推播：expo-notifications 搭配 Expo 的推播服務。
 - LINE 分享：`https://line.me/R/share?text=` 網址，內容要先做 URL 編碼。
 - 資料庫的結構變更一律寫成 `supabase/migrations/` 裡的 migration 檔案，不能直接在後台手動改。
