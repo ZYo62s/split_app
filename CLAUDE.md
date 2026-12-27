@@ -46,7 +46,7 @@
 ## 5. 資安規則（必須遵守）
 
 - **每一張資料表都要開 RLS**，而且要有 policy：只有群組成員能讀寫該群組的資料。新增資料表時，在同一個 migration 裡把 RLS 和 policy 一起寫好。
-- APP 裡只能出現 Supabase 的 `anon` key。`service_role` key 絕對不能出現在前端程式、repo 或 log 裡。
+- APP 裡只能出現 Supabase 的 publishable key（舊名 `anon` key）。`service_role` key 絕對不能出現在前端程式、repo 或 log 裡。
 - 所有密鑰都放在 `.env`，而且 `.env` 要加進 `.gitignore`。repo 只放 `.env.example`，裡面只寫欄位名稱、不寫值。
 - 不要把任何密鑰、token 或個資寫進程式碼、commit 訊息或 README。
 - 使用者輸入（金額、名稱、說明）在前端和資料庫都要驗證：金額必須是正整數，而且要設上限；文字要限制長度。
